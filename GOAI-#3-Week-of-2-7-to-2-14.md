@@ -1,7 +1,9 @@
 ### Goals -
 Attain a solid conceptual understanding of CRFs while implementing CRFs on three hold out set test cases of the CRAFT corpus.
 ### Objectives -
-Complete one test case of a held out set on the CRAFT corpus and be in position to complete the other two by 2/17.
+* Implement CRF on one real document.
+* Complete one test case of a held out set on the CRAFT corpus and be in position to complete the other two by 2/17.
+* Fully understand CRF and how it fits into machine learning.
 ### Achievements -
 Successfully implemented CRFs via a tutorial. Solidified conceptual framework of NERs. Gained greater familiarity with GitHub, Google Colab, and working in Python. 
 ### Issues -
